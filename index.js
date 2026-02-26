@@ -7,7 +7,7 @@ window.addEventListener("load", () => {
 function getUsers() {
     let html = ""
     //fetch api
-    fetch('https://magtatrabaho-ni-shi.onrender.com/api/users', {mode:'cors'})
+    fetch('https://api.sampleapis.com/switch/games', {mode:'cors'})
     .then(response=> {
         console.log(response);
         return response.json();
@@ -19,4 +19,5 @@ function getUsers() {
         })
         content.innerHTML = html;
     })
+
 }
